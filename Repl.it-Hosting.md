@@ -2,11 +2,6 @@
 
 *OBS: Será necessário criar/logar uma conta na repl.it (não será abordado essa parte no tutorial).
 
-### Antes de prosseguir:
-Verifique se todas as intents do seu bot estão ativadas como na imagem abaixo:
-
-![](https://cdn.discordapp.com/attachments/480195401543188483/906040761047478282/unknown.png)
-
 ###
 
 - 1 = Clique no botão abaixo (abra em nova aba ou janela) e aguarde:
@@ -28,43 +23,40 @@ Verifique se todas as intents do seu bot estão ativadas como na imagem abaixo:
 ![](https://cdn.discordapp.com/attachments/480195401543188483/903855391178362941/unknown.png)
 <br/><br/>
 
-### Opcional: Configurar Prefixo
-`Nota: caso este passo seja ignorado, o prefixo padrão será: !!! (@mençãodobot também conta como prefixo).
-o prefixo só será usado apenas em comandos de configuração inicial, pois todos os demais comandos são de barra/slash.`
+- 5 = Agora clique em **Run** e aguarde o bot ligar normalmente (verifique no discord se ele fica online).
+<br/><br/>
 
-- 5 = Ainda na mesma tela (com os campos vazios) em key digite **DEFAULT_PREFIX** e em value coloque o prefixo para o seu bot (não precisa ser exatamente o da imagem abaixo) e depois clique em **Add new secret**.
+- 6 = Após o bot estar online e rodando normalmente, use o comando `@seubot syncguild` em um canal do seu servidor para sincronizar os comandos slash (para comandos globais use {seuprefix}syncglobal mas este demora 1h para fazer efeito e caso tenha usado o syncguild os comandos vão aparecer duplicados).
+<br/>
+Nota: `@seubot` = menção do seu bot
+
+# Opcionais
+
+### Alterar Prefixo do bot
+
+- 1 = Na tela de secrets, em key digite **DEFAULT_PREFIX** e em value coloque o prefixo para o seu bot (não precisa ser exatamente o da imagem abaixo) e depois clique em **Add new secret**.
 
 ![](https://cdn.discordapp.com/attachments/480195401543188483/903856305792512040/unknown.png)
 <br/><br/>
 
 
-### Opcional: Suporte ao spotify
-os passos 6 e 7 para o spotify não são obrigatórios mas caso queira o suporte você terá que ter em mãos o client_id e client_secrect ([clique aqui](SPOTIFY_IDS.md) para ver o tutorial de como obté-los).
+### Suporte ao spotify
+Nota: você terá que ter em mãos o client_id e client_secret (caso não tenha, [clique aqui](https://github.com/zRitsu/disnake-LL-music-bot/wiki/Spotify-Keys) para ver o tutorial de como obté-los).
 
-- 6 = Em key digite **SPOTIFY_CLIENT_ID** e em value cole o seu client id do spotify e em seguida clique em **Add new secret**.
+- 1 = Na tela de secrets, em key digite **SPOTIFY_CLIENT_ID** e em value cole o seu client id do spotify e em seguida clique em **Add new secret**.
 
 ![](https://cdn.discordapp.com/attachments/480195401543188483/903858983620706354/unknown.png)
 <br/><br/>
 
-- 7 = Em key digite **SPOTIFY_CLIENT_SECRET** e em value cole o seu client secret do spotify e em seguida clique em **Add new secret**.
+- 2 = Na tela de secrets, em key digite **SPOTIFY_CLIENT_SECRET** e em value cole o seu client secret do spotify e em seguida clique em **Add new secret**.
 
 ![](https://cdn.discordapp.com/attachments/480195401543188483/903860032955891733/unknown.png)
 
-### Opcional: MongoDB para database
-para obter o link de sua database para o passo abaixo [clique aqui](MONGODB_SETUP.md) para ver o tutorial.
+### MongoDB para database
+para obter o link de sua database para o passo abaixo [clique aqui](https://github.com/zRitsu/disnake-LL-music-bot/wiki/MongoDB-Tutorial) para ver o guia.
 <br/>
-`Nota: Caso este passo seja ignorado, será usado o arquivo database.json para base de dados.`
 
 
-- 8 = Em key digite **MONGO** e em value cole o link da sua database do mongoDB e em seguida clique em **Add new secret**.
+- Na tela de secrets, em key digite **MONGO** e em value cole o link da sua database do mongoDB e em seguida clique em **Add new secret**.
 
 ![](https://cdn.discordapp.com/attachments/480195401543188483/903861623578591263/unknown.png)
-
-#############################################################
-
-- 9 = Com todas as secrets devidamente configuradas, clique em **Run** e aguarde o bot ligar normalmente (verifique no discord se ele fica online).
-<br/><br/>
-
-- 10 = Após o bot estar online e rodando normalmente, use o comando `@seubot syncguild` em um canal do seu servidor para sincronizar os comandos slash (para comandos globais use {seuprefix}syncglobal mas este demora 1h para fazer efeito e caso tenha usado o syncguild os comandos vão aparecer duplicados).
-<br/>
-Nota: `@seubot` = menção do seu bot
