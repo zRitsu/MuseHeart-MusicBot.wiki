@@ -30,4 +30,4 @@
 <br/>
 Nota: `@seubot` = menção do seu bot
 
-Há algumas etapas opcionais para este método de hospedagem (suporte ao spotify, mongodb como database ao invés do arquivo database.json), [**clique aqui**](https://github.com/zRitsu/disnake-LL-music-bot/wiki/Repl.it-Hosting-(Opcionais)) para conferir o guia das etapas opcionais.
+Há algumas etapas opcionais para este método de hospedagem (alteração do prefixo de configuração inicial, suporte ao spotify, mongodb como database ao invés do arquivo database.json), [**clique aqui**](https://github.com/zRitsu/disnake-LL-music-bot/wiki/Repl.it-Hosting-(Opcionais)) para conferir o guia das etapas opcionais.
