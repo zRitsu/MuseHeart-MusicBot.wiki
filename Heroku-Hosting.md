@@ -12,7 +12,7 @@
 - 2 = preencha os dados que estão como **required** na imagem abaixo (default_prefix e token do bot).
 
 Nota: para ter todas as funcionalidades do bot recomendo preencher tudo (clique nos links abaixo para ver o tutorial pra obter os devidos dados para inserir nos demais campos):<br />
-| [MongoDB](MONGODB_SETUP.md) | [Spotify client_id e client_secret](SPOTIFY_IDS.md) |
+| [MongoDB](https://github.com/zRitsu/disnake-LL-music-bot/wiki/MongoDB-Tutorial) | [Spotify client_id e client_secret](https://github.com/zRitsu/disnake-LL-music-bot/wiki/Spotify-Keys) |
 
 Após preencher todos os campos necessários clique em **Deploy app** e aguarde o processo concluir.
 
