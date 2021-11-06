@@ -3,15 +3,7 @@
 *OBS: Será necessário criar/logar uma conta na heroku (não será abordado essa parte no tutorial). 
 
 *Nota: No plano gratuito da heroku seu bot terá apenas 550 horas mensais com reboot a cada 24h, após passar esse tempo seu bot será desligado até as horas resetarem no mês seguinte (caso adicione um cartão de crédito na conta você vai ganhar 450 horas adicionais o que possibilita manter online o mês inteiro). 
-
 <br/>
-
-### Antes de prosseguir:
-Verifique se todas as intents do seu bot estão ativadas como na imagem abaixo:
-
-![](https://cdn.discordapp.com/attachments/480195401543188483/906040761047478282/unknown.png)
-
-###
 
 - 1 = Clique no botão abaixo (abra em nova aba ou janela):
 
