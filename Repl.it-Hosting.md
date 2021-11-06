@@ -29,3 +29,5 @@
 - 6 = Após o bot estar online e rodando normalmente, use o comando `@seubot syncguild` em um canal do seu servidor para sincronizar os comandos slash (para comandos globais use {seuprefix}syncglobal mas este demora 1h para fazer efeito e caso tenha usado o syncguild os comandos vão aparecer duplicados).
 <br/>
 Nota: `@seubot` = menção do seu bot
+
+Há algumas etapas opcionais para este método de hospedagem (suporte ao spotify, mongodb como database ao invés do arquivo database.json), [**clique aqui**](https://github.com/zRitsu/disnake-LL-music-bot/wiki/Repl.it-Hosting-(Opcionais)) para conferir o guia das etapas opcionais.
