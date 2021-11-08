@@ -1,4 +1,5 @@
-### Seja bem vindo ao guia de como hospedar seu próprio bot de música sem coding.
+Seja bem vindo ao guia de como hospedar seu próprio bot de música sem coding.
+
 `Nota: Este guia ainda está em fase bem inicial (apenas siga caso já tenha criado seu bot na página de desenvolvedores do discord e que ele já esteja no servidor onde será usado, pois o token do bot será um requisito obrigatório neste guia).`
 
 ### Antes de prosseguir:
