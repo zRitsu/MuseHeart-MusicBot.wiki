@@ -2,6 +2,8 @@
 
 *OBS: Será necessário criar/logar uma conta na repl.it (não será abordado essa parte no tutorial).
 
+*Não esqueça de pegar o token do bot no [portal do desenvolvedor](https://discord.com/developers/applications/)
+
 ###
 
 - 1 = Clique no botão abaixo (abra em nova aba ou janela) e aguarde:
