@@ -1,5 +1,3 @@
-# Como atualizar seu bot
-
 Guia referente ao vídeo abaixo:
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/qBM5hAnV5R4/mqdefault.jpg)](https://www.youtube.com/watch?v=qBM5hAnV5R4)
