@@ -8,4 +8,4 @@ Nota: Esse update só funciona caso não tenha modificado o código original na 
 
 ![](https://media.discordapp.net/attachments/480195401543188483/910687015132098640/unknown.png)
 
-* 2 - após um tempo o botão vai desaparecer e seu projeto estará atualizado, basta apenas parar o bot clicando no botão stop e depois clique no botão start para executar o bot novamente.
+* 2 - após um tempo o botão pull vai desaparecer (indicando que deu certo) e seu projeto estará atualizado, basta apenas parar o bot clicando no botão stop e depois clique no botão start para executar o bot novamente.
