@@ -1,6 +1,6 @@
 Guia referente ao vídeo abaixo:
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/qBM5hAnV5R4/mqdefault.jpg)](https://www.youtube.com/watch?v=qBM5hAnV5R4)
+[![Tutorial](https://img.youtube.com/vi/zTXF4QA05Ic/mqdefault.jpg)](https://www.youtube.com/watch?v=zTXF4QA05Ic)
 
 Nota: Esse update só funciona caso não tenha modificado o código original na sua repl.
 
