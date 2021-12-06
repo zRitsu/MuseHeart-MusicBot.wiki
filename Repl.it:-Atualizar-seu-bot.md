@@ -4,7 +4,7 @@ Guia referente ao vídeo abaixo:
 
 Nota: Esse update só funciona caso não tenha modificado o código original na sua repl.
 
-* 1 - Clique no botão stop pra finalizar o bot (ignore caso o botão seja o run/verde).
+* 1 - Clique no botão stop pra finalizar o bot (ignore caso o botão seja o run, pois o bot não está em execução).
 
 ![](https://media.discordapp.net/attachments/480195401543188483/917469841886158888/unknown.png)
 
