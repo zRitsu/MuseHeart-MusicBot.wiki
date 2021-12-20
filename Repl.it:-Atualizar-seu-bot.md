@@ -9,8 +9,10 @@ Nota: Esse update pode não funcionar corretamente dependendo do que você tenha
 ![](https://media.discordapp.net/attachments/480195401543188483/917469841886158888/unknown.png)
 
 * 2 - Clique em shell e digite:
-```git pull --allow-unrelated-histories -X theirs``` e dê enter
-(se aparecer a mensagem `Already up to date` significa que seu code já estava atualizado, então só prossiga pro próximo passo).
+```
+git pull --allow-unrelated-histories -X theirs
+```
+e dê enter (se aparecer a mensagem `Already up to date` significa que seu code já estava atualizado, então só prossiga pro próximo passo).
 
 ![](https://media.discordapp.net/attachments/480195401543188483/922356741390360587/unknown.png)
 
