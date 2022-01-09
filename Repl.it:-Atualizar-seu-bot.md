@@ -10,7 +10,7 @@ Nota: Esse update pode desfazer qualquer alteração que tenha feito no code ori
 
 * 2 - Clique em shell e digite:
 ```
-git reset --hard && git pull --allow-unrelated-histories -X theirs && pip3 install -U -r requirements.txt
+git reset --hard && git pull --allow-unrelated-histories -X theirs && pip3 install -r requirements.txt --force-reinstall
 ```
 e dê enter (se aparecer a mensagem `Already up to date` significa que seu code já estava atualizado, então só prossiga pro próximo passo).
 
