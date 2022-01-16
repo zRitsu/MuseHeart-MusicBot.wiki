@@ -19,5 +19,3 @@ e dê enter (se aparecer a mensagem `Already up to date` significa que seu code 
 * 3 - clique no botão run para executar o bot novamente.
 
 ![](https://media.discordapp.net/attachments/480195401543188483/917470609884205106/unknown.png)
-
-## Nota: É recomendável usar o comando sync novamente após cada update (pois há casos que os comandos de barra são alterados, o que pode ocorrer erros após o update).
