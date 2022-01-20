@@ -28,7 +28,7 @@
 - 5 = Agora clique em **Run** e aguarde o bot ligar normalmente (verifique no discord se ele fica online).
 <br/><br/>
 
-- 6 = Após o bot estar online e rodando normalmente, use o comando `@seubot syncguild` em um canal do seu servidor para sincronizar os comandos slash (para comandos globais use {seuprefix}syncglobal mas este demora 1h para fazer efeito e caso tenha usado o syncguild os comandos vão aparecer duplicados). Nota: `@seubot` = menção do seu bot.
+- 6 = Após o bot estar online e rodando normalmente, teste os comandos de barra **/**. Caso os comandos não apareçam use o comando `@teubot syncguild` e tente seguir os passos citados na mensagem.
 
 ***
 
