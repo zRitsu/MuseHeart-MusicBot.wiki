@@ -2,7 +2,7 @@ Guia referente ao vídeo abaixo:
 
 [![Tutorial](https://img.youtube.com/vi/zTXF4QA05Ic/mqdefault.jpg)](https://www.youtube.com/watch?v=zTXF4QA05Ic)
 
-Nota: Esse update pode desfazer qualquer alteração que tenha feito no code original!
+Nota: Esse update pode desfazer qualquer alteração particular que você tenha feito no code original.
 
 * 1 - Clique em stop pra parar o bot (ignore este passo caso seja o run, pois o bot já está parado).
 
