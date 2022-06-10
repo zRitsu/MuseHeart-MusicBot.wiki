@@ -73,7 +73,7 @@
 ![](https://cdn.discordapp.com/attachments/480195401543188483/903841860722786404/Screenshot_15.png)
 <br/><br/>
 
-- 16 = Cole o link em algum lugar e troque onde tem o `<password>` pela sua senha de usuário (do passo 9).
+- 16 = Cole o link em algum lugar e troque onde tem o `<password>` pela sua senha de usuário (do passo 9 e sem os <>).
 
 
 - 17 = Agora só copie o link com a sua senha e guarde em um local seguro até ser solicitado em alguma parte do tutorial.
