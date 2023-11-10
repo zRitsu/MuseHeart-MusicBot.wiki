@@ -1,6 +1,6 @@
 # Mini-Guia de como atualizar o lavalink.jar e a [source de músisca](https://github.com/zRitsu/MuseHeart-MusicBot)
 
-* Nota: Relacionado ao lavalink.jar este guia válido apenas pra quem usa servidor lavalink **LOCAL**.
+* Nota: Relacionado ao lavalink.jar é válido apenas pra quem usa servidor lavalink **LOCAL**.
 
 OBS: os comandos abaixo devem ser utilizados em um canal de texto no discord no qual o bot tem acesso.
 
